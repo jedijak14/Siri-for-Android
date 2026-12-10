@@ -120,7 +120,8 @@ enum class DeviceControlType {
 
 enum class SpecialPermissionType {
     WRITE_SETTINGS,
-    DND_POLICY
+    DND_POLICY,
+    NOTIFICATION_LISTENER
 }
 
 enum class ActionIconType {
