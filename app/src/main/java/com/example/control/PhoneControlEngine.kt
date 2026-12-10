@@ -286,8 +286,13 @@ class PhoneControlEngine(
 
     fun readActiveNotifications(): ToolExecutionResult {
         return ToolExecutionResult(
-            spokenSummary = "Check your Messages, Gmail, Outlook, or Calendar connectors to view recent updates.",
+            spokenSummary = "I need Notification Access to read your alerts. Enable it below and I'll summarize your notifications.",
             cards = listOf(
+                SiriCardPayload.PermissionPromptCard(
+                    title = "Notification Access",
+                    reason = "Allow Siri to read your notifications so I can summarize alerts, messages, and app updates for you.",
+                    permissionType = SpecialPermissionType.NOTIFICATION_LISTENER
+                ),
                 SiriCardPayload.AppActionCard(
                     title = "Messages",
                     subtitle = "Open Android Messages inbox",
@@ -295,7 +300,7 @@ class PhoneControlEngine(
                     iconType = ActionIconType.MESSAGE
                 )
             ),
-            stepLog = "Checked notifications"
+            stepLog = "Notification access required"
         )
     }
 

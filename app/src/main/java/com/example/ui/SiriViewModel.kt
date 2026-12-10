@@ -724,6 +724,7 @@ class SiriViewModel(application: Application) : AndroidViewModel(application) {
         return when (type) {
             SpecialPermissionType.WRITE_SETTINGS -> Intent(Settings.ACTION_MANAGE_WRITE_SETTINGS, pkgUri)
             SpecialPermissionType.DND_POLICY -> Intent(Settings.ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS)
+            SpecialPermissionType.NOTIFICATION_LISTENER -> Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS)
         }.apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
