@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Siri</string>
+    <string name="siri_orb_description">Siri voice orb</string>
+    <string name="siri_hint_listen">What can I help you with?</string>
+    <string name="siri_hint_listening">Listening…</string>
+    <string name="siri_hint_thinking">One moment…</string>
+    <string name="siri_type_placeholder">Type to Siri…</string>
+    <string name="siri_send">Send</string>
+    <string name="siri_type_button">Type to Siri</string>
+    <string name="siri_settings_button">Siri Settings</string>
+    <string name="siri_voice_mute">Toggle voice response</string>
+    <string name="siri_clear_history">Clear conversation</string>
+    <string name="siri_close_overlay">Close Siri</string>
+    <string name="siri_hold_tip">Tap or hold the orb, or hold your Power button once set as Default Assistant</string>
+    <string name="settings_title">Siri &amp; Search</string>
+    <string name="settings_done">Done</string>
+</resources>

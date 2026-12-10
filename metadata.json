@@ -1,0 +1,6 @@
+{
+  "name": "Siri",
+  "description": "Siri-style voice assistant with glowing orb UI, frosted glass cards, power-button assistant launch, custom API key support, and Android device controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
